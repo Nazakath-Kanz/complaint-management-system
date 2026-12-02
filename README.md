@@ -104,4 +104,6 @@ The list of fields still missing from a complaint is stored as a JSON string in 
 
 ## Demo videos
 
-Two videos are submitted alongside this repo: one showing all three required tools and all the bonus features actually working, and one walking through the code end to end, from the frontend input through the API, the LangGraph pipeline, and back to the form.
+Working demo: a short video showing the system taking in a complaint and handling it from start to finish. [Watch here](https://drive.google.com/file/d/1I9mn6KGfEKRQobT9kwmQi-ovu15HnY1D/view?usp=sharing)
+
+Code walkthrough: a video following the code from the form the user fills in, through the API and the eight step AI pipeline, and back to the result. [Watch here](https://drive.google.com/file/d/1SXyzGDEBwTg_vWO8_WJdTcRO7xcwt1Be/view?usp=sharing)
